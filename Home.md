@@ -7,7 +7,7 @@ The code presented here was used to discover and characterize a novel overlappin
 
 2. POLG is of significant clinical relevance. Many mutations have been mapped across its mRNA that link to mitochondrial disease. Given the extent of overlap with ORF-Y, it is possible that the mechanism of action of some of these mutations is a combined effect exerted on both the protein products of main ORF and ORF-Y. 
 
-## **Breakdown of Figures **
+## **Breakdown of Figures**
 
 The following will cogently run the readers through how the analysis of each of the figures was conducted with the accompanying code. 
 
