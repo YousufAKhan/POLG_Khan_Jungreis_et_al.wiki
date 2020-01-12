@@ -23,4 +23,10 @@ The video below gives a brief walkthrough how to recreate the Synplots in Figure
 
 [![Figure 2](http://img.youtube.com/vi/QD8PCj5BA-M/0.jpg)](https://www.youtube.com/watch?v=QD8PCj5BA-M "Figure 2")
 
+### *Figure 3*
 
+Panel a - Global ribosome profiling for POLG was mined from GWIPSviz. A link to an in-browswer view of a similar region can be found here (https://gwips.ucc.ie/cgi-bin/hgTracks?db=hg38&lastVirtModeType=default&lastVirtModeExtraState=&virtModeType=default&virtMode=0&nonVirtPosition=&position=chr15%3A89333747%2D89333820&hgsid=101372_aEB2npsxOKHmIw45L71UMoAE5pnZ)
+
+Panel b - Global ribosome profiling for POLG ORF-Y stop codon was mined from TRIPSviz.k A link to an in-browswer view of a similar region can be found here (https://trips.ucc.ie/homo_sapiens/Gencode_v25/interactive_plot/?files=&ribo_studies=18,20,21,23,24,27,28,29,31,32,33,34,35,38,39,42,43,44,45,56,58,60,62,63,64,67,89,90,99,101,102,103,107,113,122,124,130,134,138,141,144,150,152,153,165,171,172,176,177,178,179,181,183,190,191,192,201,204,212,216,217,222,225,229,234,&tran=ENST00000268124&minread=25&maxread=150&user_dir=fiveprime&ambig=F&cov=F&lg=T&nuc=T&rs=0&crd=F&short=qw0)
+
+Panel c - 
