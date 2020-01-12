@@ -13,3 +13,13 @@ The following will cogently run the readers through how the analysis of each of 
 
 ### *Figure 1*
 
+Panel a - Schematic of POLG mRNA: Generated in Powerpoint/Adobe Illustrator using https://uswest.ensembl.org/Homo_sapiens/Transcript/Summary?g=ENSG00000140521;r=15:89316305-89334795;t=ENST00000268124 as a guide
+
+Panel b - PhyloCSF analysis of POLG: PhyloCSF is well documented and more information can be found at https://github.com/mlin/PhyloCSF/wiki
+
+### *Figure 2*
+
+The accompanying code is available
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/QD8PCj5BA-M" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+
