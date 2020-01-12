@@ -19,8 +19,8 @@ Panel b - PhyloCSF analysis of POLG: PhyloCSF is well documented and more inform
 
 ### *Figure 2*
 
-The accompanying code is available
+The video below gives a brief walkthrough how to recreate the Synplots in Figure 2 (click on the image).The accompanying code is available on the GitHub Page
 
-[![Audi R8](http://img.youtube.com/vi/QD8PCj5BA-M/0.jpg)](https://www.youtube.com/watch?v=QD8PCj5BA-M "Figure 2")
+[![Figure 2](http://img.youtube.com/vi/QD8PCj5BA-M/0.jpg)](https://www.youtube.com/watch?v=QD8PCj5BA-M "Figure 2")
 
 
