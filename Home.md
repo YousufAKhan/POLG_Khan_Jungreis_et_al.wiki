@@ -21,6 +21,6 @@ Panel b - PhyloCSF analysis of POLG: PhyloCSF is well documented and more inform
 
 The accompanying code is available
 
-[![Audi R8](http://img.youtube.com/vi/KOxbO0EI4MA/0.jpg)](https://www.youtube.com/watch?v=KOxbO0EI4MA "Audi R8")
+[![Audi R8](http://img.youtube.com/vi/QD8PCj5BA-M/0.jpg)](https://www.youtube.com/watch?v=QD8PCj5BA-M "Figure 2")
 
 
