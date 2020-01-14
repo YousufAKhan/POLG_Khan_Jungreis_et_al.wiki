@@ -32,3 +32,9 @@ Panel b - Global ribosome profiling for POLG ORF-Y stop codon was mined from TRI
 Panel c - See the video below
 
 [![Figure 3](http://img.youtube.com/vi/GpF-qReWQ38/0.jpg)](https://www.youtube.com/watch?v=GpF-qReWQ38-M "Figure 3")
+
+##Figure 4
+
+See the video below
+
+[![Figure 4](http://img.youtube.com/vi/o0RhC-57Heg/0.jpg)](https://www.youtube.com/watch?v=o0RhC-57Heg "Figure 4")
