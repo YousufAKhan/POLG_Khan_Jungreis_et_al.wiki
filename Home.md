@@ -57,7 +57,7 @@ This figure is simply a model. This was generated with a combination of Powerpoi
 
 ## *Extended figures and tables*
 
-All the original code, annotated when necessary, used to generate both the main figures and extended figures can be found in the files portion as well
+All the original code (POLG Representative Organisms Bioinformatic Analysis.ipynb), annotated when necessary, used to generate both the main figures and extended figures can be found in the files portion as well
 
 
 If there are any additional questions or comments, please do not hesitate to email me at YousufAKhan1996@gmail.com, Yousuf@stanford.edu, or Yak22@cam.ac.uk
