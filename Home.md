@@ -9,7 +9,7 @@ The code presented here was used to discover and characterize a novel overlappin
 
 ## **Breakdown of Figures**
 
-The following will cogently run the readers through how the analysis of each of the figures was conducted with the accompanying code. 
+The following will cogently run the readers through how the analysis of each of the figures was conducted with the accompanying code. I have included trimmed code that helps recreate each of the main figures and I have also included the original Python 3 code that was used to generate most figures in the manuscript. 
 
 ### *Figure 1*
 
@@ -41,4 +41,23 @@ See the video below
 
 ## *Figure 5*
 
-The following PRIDE datasets (PXD000561, PXD002967)
+The following PRIDE datasets (PXD000561, PXD002967) were downloaded and converted to the mzML spectra using multiple search engines in a high confidence OpenMS workflow that has already been described in Wright et. al (https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4895710/)  and Weisser et. al (https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5703597/).
+
+## *Figure 6* 
+
+Panel a: A schematic of ORF-Z in the POLG mRNA 9https://uswest.ensembl.org/Homo_sapiens/Transcript/Summary?g=ENSG00000140521;r=15:89316305-89334795;t=ENST00000268124)
+
+Panel b: Ribosome profiling mined from GWIPS-viz. A similar view of the mRNA presented in the figure is shown here (https://gwips.ucc.ie/cgi-bin/hgTracks?db=hg38&lastVirtModeType=default&lastVirtModeExtraState=&virtModeType=default&virtMode=0&nonVirtPosition=&position=chr15%3A89333739%2D89333903&hgsid=101372_aEB2npsxOKHmIw45L71UMoAE5pnZ)
+
+Panel c: Similar to figure 4a, a sequence motif was created for the ATG context of ORF-Z. Code for this figure is uploaded
+
+## *Figure 7*
+
+This figure is simply a model. This was generated with a combination of Powerpoint and Adobe Illustrator.
+
+## *Extended figures and tables*
+
+All the original code, annotated when necessary, used to generate both the main figures and extended figures can be found in the files portion as well
+
+
+If there are any additional questions or comments, please do not hesitate to email me at YousufAKhan1996@gmail.com, Yousuf@stanford.edu, or Yak22@cam.ac.uk
